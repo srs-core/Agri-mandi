@@ -201,7 +201,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentView, onNavigate }) => {
                 {showNotifications && (
                   <div className="notifications-dropdown">
                     <div className="notifications-header">
-                      <span>Notifications</span>
+                      <span>🔔Notifications</span>
                       <button
                         className="btn-text-sm"
                         onClick={() => setShowNotifications(false)}
