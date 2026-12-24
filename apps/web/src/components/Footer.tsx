@@ -24,6 +24,7 @@ export const Footer: React.FC = () => {
             <li>🌾 Grains & Cereals (Sharbati Wheat, Basmati)</li>
             <li>🫘 Pulses & Legumes (Chana, Tur/Arhar, Moong)</li>
             <li>🌿 Organic Spices (Turmeric, Jeera, Pepper)</li>
+            <li>And much more..</li>
           </ul>
         </div>
 
@@ -45,7 +46,7 @@ export const Footer: React.FC = () => {
           </h4>
           <div style={{ padding: '0.75rem 1rem', background: 'var(--color-surface)', border: '1px solid var(--color-border)', borderRadius: 'var(--radius-md)' }}>
             <div style={{ fontSize: 'var(--text-xs)', fontWeight: 800, color: 'var(--color-primary)', marginBottom: '0.2rem' }}>
-              SIH 2026 PS SIH26033
+              Future SIH Team
             </div>
             <div style={{ fontSize: 'var(--text-xs)', color: 'var(--color-text-secondary)' }}>
               FastAPI • PostgreSQL / PostGIS • React 19 • Leaflet OSM • OR-Tools
