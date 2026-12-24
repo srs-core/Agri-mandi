@@ -158,7 +158,7 @@ export const CreateProduceLotView: React.FC<CreateProduceLotViewProps> = ({ onNa
             <div className="form-group flex-2">
               <label htmlFor="commodityId">Select Crop Commodity *</label>
               {loadingCommodities ? (
-                <div>Loading commodities...</div>
+                <div>Wait till we load commodities...</div>
               ) : (
                 <select
                   id="commodityId"
@@ -368,7 +368,7 @@ export const CreateProduceLotView: React.FC<CreateProduceLotViewProps> = ({ onNa
               <input
                 id="postalCode"
                 type="text"
-                placeholder="e.g. 422209"
+                placeholder="e.g. 411046"
                 value={postalCode}
                 onChange={(e) => setPostalCode(e.target.value)}
                 className="form-input"
